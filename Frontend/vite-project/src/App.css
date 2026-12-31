@@ -994,3 +994,370 @@ body {
   color: #102A2A;
 }
 
+
+/* ===== DOCUMIND PROFESSIONAL BLUE THEME ===== */
+
+:root {
+  --navy: #172554;
+  --navy-light: #1E3A8A;
+  --ice-blue: #EFF6FF;
+  --sky-blue: #38BDF8;
+  --primary: #0284C7;
+  --primary-hover: #0369A1;
+  --white: #FFFFFF;
+  --text: #334155;
+  --muted: #64748B;
+  --border: #DBEAFE;
+}
+
+/* Main background */
+body,
+.app-container,
+.main-content {
+  background-color: var(--ice-blue) !important;
+  color: var(--text);
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: var(--navy) !important;
+  color: var(--white) !important;
+}
+
+.sidebar h1,
+.sidebar h2,
+.sidebar h3 {
+  color: var(--white) !important;
+}
+
+.sidebar button {
+  background-color: var(--navy-light);
+  color: var(--white);
+  border-color: rgba(255,255,255,0.15);
+}
+
+.sidebar button:hover {
+  background-color: var(--primary);
+}
+
+/* Topbar */
+.topbar {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border);
+}
+
+/* Welcome section */
+.welcome {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.welcome h1,
+.welcome h2,
+.welcome h3 {
+  color: var(--navy);
+}
+
+/* Chat section */
+.chat-section {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+/* AI messages */
+.ai-message {
+  background-color: #F0F9FF !important;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* User messages */
+.user-message {
+  background-color: #DBEAFE !important;
+  color: var(--navy);
+  border: 1px solid #BFDBFE;
+}
+
+/* Text box - preserve existing layout */
+.chat-input,
+.chat-composer {
+  background-color: var(--white) !important;
+  border: 1px solid var(--border);
+}
+
+.chat-input input,
+.chat-composer input,
+.chat-composer textarea {
+  color: var(--text);
+  background: transparent;
+}
+
+/* Send button */
+.whatsapp-send,
+.send-button {
+  background-color: var(--primary) !important;
+  color: var(--white);
+}
+
+.whatsapp-send:hover,
+.send-button:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+/* Microphone and attachment */
+.whatsapp-mic,
+.attach-button {
+  background-color: var(--navy) !important;
+  color: var(--white);
+}
+
+.whatsapp-mic:hover,
+.attach-button:hover {
+  background-color: var(--navy-light) !important;
+}
+
+/* File upload */
+.upload-section,
+.upload-box,
+.browse-file-box {
+  background-color: #F0F9FF;
+  border-color: var(--sky-blue);
+  color: var(--text);
+}
+
+/* Selected file */
+.selected-file {
+  background-color: var(--ice-blue);
+  border-color: var(--border);
+  color: var(--navy);
+}
+
+
+/* =================================
+   DOCUMIND - MODERN AI SAAS DESIGN
+================================= */
+
+:root {
+  --navy: #172554;
+  --navy-light: #23366D;
+  --blue: #0284C7;
+  --sky: #38BDF8;
+  --ice: #F3F8FF;
+  --white: #FFFFFF;
+  --text: #334155;
+  --muted: #718096;
+  --border: #E2EAF5;
+}
+
+/* Main background */
+body,
+.app-container,
+.main-content {
+  background: var(--ice) !important;
+  color: var(--text);
+}
+
+/* Sidebar */
+.sidebar {
+  background: var(--navy) !important;
+  padding: 24px 16px;
+}
+
+.sidebar h1 {
+  letter-spacing: -0.5px;
+  font-weight: 750;
+}
+
+.sidebar-menu button,
+.sidebar .new-chat-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-menu button:hover,
+.sidebar .new-chat-btn:hover {
+  background: var(--navy-light);
+  border-color: rgba(255,255,255,0.1);
+}
+
+/* Recent chat items */
+.history-sidebar-item {
+  background: transparent !important;
+  border-radius: 9px;
+  padding: 11px 12px;
+  transition: background 0.2s ease;
+}
+
+.history-sidebar-item:hover {
+  background: var(--navy-light) !important;
+}
+
+/* Main content spacing */
+.main-content {
+  padding: 25px 28px;
+  gap: 0;
+}
+
+/* Topbar */
+.topbar {
+  min-height: 65px;
+  padding: 14px 25px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: 0 3px 12px rgba(23,37,84,0.04);
+}
+
+/* Welcome panel */
+.welcome {
+  padding: 18px 28px !important;
+  min-height: auto !important;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--white) !important;
+  box-shadow: 0 3px 12px rgba(23,37,84,0.04);
+  margin-bottom: 18px;
+}
+
+.welcome h1 {
+  font-size: 27px;
+  letter-spacing: -0.7px;
+  margin-bottom: 5px;
+}
+
+.welcome p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* Chat panel */
+.chat-section {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--white) !important;
+  box-shadow: 0 4px 18px rgba(23,37,84,0.045);
+  padding: 28px;
+}
+
+/* Chat messages */
+.chat-messages {
+  gap: 20px;
+}
+
+.ai-message,
+.user-message {
+  padding: 15px 18px;
+  border-radius: 15px;
+  line-height: 1.65;
+  max-width: 80%;
+  box-shadow: 0 2px 6px rgba(23,37,84,0.035);
+}
+
+.ai-message {
+  background: #F0F7FF !important;
+  border: 1px solid #E0EDFA;
+  color: var(--text);
+}
+
+.user-message {
+  background: #E0F2FE !important;
+  border: 1px solid #BAE6FD;
+  color: var(--navy);
+}
+
+/* Message composer - preserve input layout */
+.chat-input,
+.chat-composer {
+  background: var(--white) !important;
+  border: 1px solid #DCE7F4;
+  border-radius: 16px;
+  padding: 12px 14px;
+  box-shadow: 0 5px 18px rgba(23,37,84,0.06);
+}
+
+.chat-input input,
+.chat-composer input,
+.chat-composer textarea {
+  background: transparent;
+  color: var(--text);
+}
+
+/* Action buttons */
+.whatsapp-send,
+.send-button {
+  background: var(--blue) !important;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.whatsapp-send:hover,
+.send-button:hover {
+  background: #0369A1 !important;
+  transform: translateY(-2px);
+}
+
+.whatsapp-mic,
+.attach-button {
+  background: var(--navy) !important;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.whatsapp-mic:hover,
+.attach-button:hover {
+  background: var(--navy-light) !important;
+}
+
+/* Speech controls */
+.voice-controls button {
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+}
+
+/* Upload area */
+.upload-section,
+.upload-box,
+.browse-file-box {
+  border-radius: 14px;
+  background: #F0F7FF;
+  border-color: #B9DDF8;
+}
+
+/* Selected file */
+.selected-file {
+  border-radius: 10px;
+  background: #EFF6FF;
+  border: 1px solid #D6E8FA;
+}
+
+/* Consistent transitions */
+button {
+  transition: all 0.2s ease;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .main-content {
+    padding: 12px;
+  }
+
+  .welcome {
+    padding: 15px !important;
+  }
+
+  .chat-section {
+    padding: 16px;
+  }
+
+  .ai-message,
+  .user-message {
+    max-width: 95%;
+  }
+}
+
+
